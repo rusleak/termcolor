@@ -8,6 +8,25 @@
 [![Licence](https://img.shields.io/github/license/termcolor/termcolor.svg)](COPYING.txt)
 [![Code style: Black](https://img.shields.io/badge/code%20style-Black-000000.svg)](https://github.com/psf/black)
 
+## Module 4: custom status messages
+
+This lab fork adds `status(text, level="success")` for green SUCCESS, yellow
+WARNING and red ERROR messages. It supports `no_color` and `force_color`.
+The implementation and tests are on the `feature/status-messages` branch.
+
+Run the included standalone demonstration with Python 3.11 or newer:
+
+```bash
+git clone --branch feature/status-messages https://github.com/rusleak/termcolor.git
+cd termcolor
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e .
+python app.py
+```
+
+The original library documentation follows below.
+
 ## Installation
 
 ### From PyPI
