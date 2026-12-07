@@ -312,6 +312,28 @@ def colored(
     return result
 
 
+
+def status(
+    text: object,
+    level: str = "success",
+    *,
+    no_color: bool | None = None,
+    force_color: bool | None = None,
+) -> str:
+    """Format a success, warning or error message with a label and colour."""
+    colors = {"success": "green", "warning": "yellow", "error": "red"}
+    if level not in colors:
+        msg = f"Unknown status level: {level!r}"
+        raise ValueError(msg)
+    return colored(
+        f"[{level.upper()}] {text}",
+        colors[level],
+        attrs=["bold"],
+        no_color=no_color,
+        force_color=force_color,
+    )
+
+
 def cprint(
     text: object,
     color: str | tuple[int, int, int] | None = None,

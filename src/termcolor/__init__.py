@@ -66,6 +66,7 @@ from termcolor.termcolor import (
     colored,
     cprint,
     reset,
+    status,
 )
 
 __all__ = [
@@ -118,6 +119,7 @@ __all__ = [
     "red",
     "reset",
     "reverse",
+    "status",
     "strike",
     "underline",
     "white",
